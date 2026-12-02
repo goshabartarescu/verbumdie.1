@@ -1,0 +1,6 @@
+{
+  "name": "VerbumDie",
+  "description": "A luxury offline multi-language lexicon, daily word widget studio, spaced testing cadence, and AI contextual sentence companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
